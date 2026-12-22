@@ -5,6 +5,7 @@ I'm an Information Systems graduate (MAHE Dubai) looking for data analyst, BI an
 ### Project
 
 **[BioVault](https://github.com/404PantsNotFound/BioVault)** · Python, Flask, Solidity, Circom
+
 A graduation team project on fingerprint login using zero-knowledge proofs. It's a tested prototype, and the README says plainly what works and what doesn't.
 
 ### Experience
